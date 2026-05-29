@@ -1,0 +1,6 @@
+{
+  "name": "Mô phỏng Giải thuật Di truyền",
+  "description": "Ứng dụng trực quan hoá sinh động Giải thuật di truyền (Genetic Algorithm) với bài toán Khỉ gõ chữ và Người bán hàng (TSP).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
